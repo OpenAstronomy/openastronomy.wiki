@@ -35,7 +35,7 @@ Familiarity with Python.
 1. New `Lightcurve` factory class.
 1. Correct handling of meta data in join and split operations.
 
-**Possible mentors/help by**
+**Possible mentors**
 
 Stuart Mumford, Dan Ryan, Andrew Inglis
 
@@ -57,7 +57,7 @@ There are various other maintenance tasks which need undertaking (https://github
 
 Familiarity with Python, knowledge of database design would be advantageous.
 
-**Possible mentors/help by** Stuart Mumford
+**Possible mentors**
 
 Stuart Mumford, Steven Christe.
 
