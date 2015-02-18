@@ -74,8 +74,18 @@ when such data is analysed: eg. energy ranges binning, visualisation, ...
 * **Possible mentors** David PS (or other SunPy member), Timo Laitinen and/or Silvia Dalla (University of Central Lancashire)
 
 ## Integrating ChiantiPy and SunPy
-* **Description**: The CHIANTI atomic physics database is a valuable resource for solar physics.  It allows the spectra of various types of solar plasma (e.g., flare, quiet sun, etc.) to be calculated from their abundances, ionisation states, etc.  This is essential to understand instrument response functions, spectral observations, and so on.
-Currently, ChiantiPy and SunPy are incompatible due to issues such as licenses.  This project would involve development an interface between these two packages so that CHIANTI can be used by solar physicists through SunPy.
+
+* **Description**:
+
+ The [CHIANTI](http://www.chiantidatabase.org/) atomic physics database is a valuable resource for solar physics. The CHIANTI database holds a large amount of information on the physical properties of different elements in different ionisation states and enabled the calculation of various parameters from this information. Using CHIANTI it is possible to calculate the spectra of various types of solar plasma (e.g., flare, quiet sun, etc.) from the observed elemental abundances and ionisation states.
+These synthetic spectra are essential for comparing to the data observed by various instruments to calculate the response functions of the instruments and to compare to the properties of observed plasma to allow the calculation of physical parameters such as temperature.
+
+Currently, no SunPy code uses the Python interface to the CHIANTI database [ChiantiPy](http://chiantipy.sourceforge.net/). This project would develop the routines to be included in SunPy to use ChiantiPy for various physical calculations desired. The first potential use of ChiantiPy in SunPy is in the `sunpy.instr.goes` module, where currently data tables calculated using CHIANTI are downloaded from the Solar Software (SSW) distribution, these data tables should be created using SunPy.
+
+Other potential application of ChiantiPy in SunPy include:
+
+1. Conversion of ChiantiPy spectra objects to SunPy Spectra objects.
+1. 
 
 * **Requirements**:
 
