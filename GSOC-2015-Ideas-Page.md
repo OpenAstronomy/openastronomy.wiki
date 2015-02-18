@@ -62,20 +62,22 @@ Familiarity with Python, knowledge of database design would be advantageous.
 Stuart Mumford, Steven Christe.
 
 ## Support for analysis of Solar Energetic Particles
-* **Description** SunPy is able to read lightcurve from different sources (GOES x-ray, Lyra, Norh,...), however these are not all.
+**Description**
+
+SunPy is able to read lightcurve from different sources (GOES x-ray, Lyra, Norh,...), however these are not all.
 SoHO/ERNE (Energetic and Relativistic Nuclei and Electron experiment on board SoHO) measures
 one of the important effects in Space Weather, [Solar Energetic Particles](https://en.wikipedia.org/wiki/Solar_energetic_particles) (SEP).
 The data of such instrument (as for GOES particle measurements) comes as plaintext csv files with header information.
 This project should be able to read these in as a lightcurve object and allow to perform the basic operations used
 when such data is analysed: eg. energy ranges binning, visualisation, ...
 
-* **Requirements** None.
+**Requirements** None.
 
-* **Possible mentors** David PS (or other SunPy member), Timo Laitinen and/or Silvia Dalla (University of Central Lancashire)
+**Possible mentors** David PS (or other SunPy member), Timo Laitinen and/or Silvia Dalla (University of Central Lancashire)
 
 ## Integrating ChiantiPy and SunPy
 
-* **Description**:
+**Description**:
 
 The [CHIANTI](http://www.chiantidatabase.org/) atomic physics database is a valuable resource for solar physics. The CHIANTI database holds a large amount of information on the physical properties of different elements in different ionisation states and enabled the calculation of various parameters from this information. Using CHIANTI it is possible to calculate the spectra of various types of solar plasma (e.g., flare, quiet sun, etc.) from the observed elemental abundances and ionisation states.
 These synthetic spectra are essential for comparing to the data observed by various instruments to calculate the response functions of the instruments and to compare to the properties of observed plasma to allow the calculation of physical parameters such as temperature.
@@ -87,9 +89,9 @@ Other potential application of ChiantiPy in SunPy include:
 1. Conversion of ChiantiPy spectra objects to SunPy Spectra objects.
 1. 
 
-* **Requirements**:
+**Requirements**:
 
-* **Expected Outcomes**: This project would facilitate SunPy becoming independent from Solar SoftWare (SSW) in producing and maintaining files required by the sunpy.instr.goes module for determining the thermodynamic properties of the emitting plasma observed by GOES.  It would also allow SunPy users to calculate spectra and exclusively through python without relying on SSW.
+**Expected Outcomes**: This project would facilitate SunPy becoming independent from Solar SoftWare (SSW) in producing and maintaining files required by the sunpy.instr.goes module for determining the thermodynamic properties of the emitting plasma observed by GOES.  It would also allow SunPy users to calculate spectra and exclusively through Python without relying on SSW.
 
 **Possible mentors** Daniel Ryan
 
