@@ -106,7 +106,7 @@ Currently, no SunPy code uses the Python interface to the CHIANTI database [Chia
 Other potential application of ChiantiPy in SunPy include:
 
 1. Conversion of ChiantiPy spectra objects to SunPy Spectra objects.
-1. Calculation of AIA temperature response functions from ChiantyPy contribution functions.
+1. Calculation of AIA temperature response functions from ChiantiPy contribution functions.
 
 **Requirements**:
 
