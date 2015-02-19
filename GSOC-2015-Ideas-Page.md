@@ -116,7 +116,7 @@ Other potential application of ChiantiPy in SunPy include:
 
 ************************
 
-# Chianti
+# ChiantiPy
 
 ## GUI Spectral Explorer
 
