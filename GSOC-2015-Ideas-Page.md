@@ -1,6 +1,15 @@
 # SunPy
 
 ### IRIS, 4D Cubes and GUI
+
+*Requirements:* Python and basic knowledge of GUI design. 
+
+*Astronomy knowledge needed:* None
+
+*Expected Outcomes:* 4D Cube class, GUI Ginga plugin
+
+*Mentors:* Steven Christe (NASA GSFC, SunPy), Stuart Mumford (Sheffield University)
+
 #### Description:
 
 Recently, a new Sun observing satellite was launched, called [IRIS](http://iris.lmsal.com).
@@ -32,14 +41,6 @@ Plugin Features:
 2. WCS integration?
 3. Perform slit analysis, being able to choose: time and wavelength range 
 4. TBA
-
-*Requirements:* Python and basic knowledge of GUI design. 
-
-*Astronomy knowledge needed:* None
-
-*Expected Outcomes:* 4D Cube class, GUI Ginga plugin
-
-*Mentors:* Steven Christe (NASA GSFC, SunPy), Stuart Mumford (Sheffield University)
 
 ## IRIS Integration
 **Description**:
