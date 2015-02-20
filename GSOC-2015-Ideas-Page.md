@@ -38,9 +38,10 @@ Since Ginga has a QT backend we will exploit.
 
 Plugin Features:
 
-1. Open FITS file and call the correct SunPy Map or Cube class. Ideally full IRIS support
-2. WCS integration?
-3. Perform slit analysis, being able to choose: time and wavelength range 
+1. Full IRIS support.
+1. Open FITS file and call the correct SunPy Map or Cube class.
+1. Solar coordinate integration.
+1. Perform slit extraction with the ability to choose a time and/or wavelength range.
 
 ## IRIS Integration
 **Description**:
