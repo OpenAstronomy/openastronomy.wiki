@@ -4,6 +4,8 @@
 
 *Requirements:* Python and basic knowledge of GUI design. 
 
+*Difficulty:* Intermediate to Expert
+
 *Astronomy knowledge needed:* None
 
 *Expected Outcomes:* 4D Cube class, GUI Ginga plugin
