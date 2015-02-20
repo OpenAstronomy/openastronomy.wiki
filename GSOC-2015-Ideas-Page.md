@@ -1,5 +1,43 @@
-
 # SunPy
+
+## IRIS, 4D Cubes and GUI
+**Description**:
+
+Recently, a new Sun observing satellite was launched, called [IRIS](http://iris.lmsal.com).
+It performs high-resolution, multi-wavelength observations of the solar atmosphere.
+As a result, the data is saved out as 4D cubes. These cubes have the following structure, [Time, Wavelength, Spatial].
+This format is also used by other ground and space-based telescopes.
+
+Traditionally (which is a powerful thing in astronomy), data analysis is done using a programming language called IDL.
+Using this language, a GUI was created called [CRISPEX](http://folk.uio.no/gregal/crispex/) that is used to do simple but effective analysis.
+
+This project aims to create a smaller scale version that uses [Ginga](http://ejeschke.github.io/ginga/) as a backend.
+Ginga is a file viewer that was created with astrophysics in mind.
+It allows basic manipulation of FIT files, the standard container in astrophysics. 
+A python plugin can be created to open 3D/4D datasets and perform basic analysis, such as, slit extraction.
+
+To achieve this, a previous ESA summer project created a cube class.
+While finished, it was never integrated into SunPy.
+The code was created to hold and manipulate complex datatypes. 
+It is similar in style to the SunPy Map Class and follows that convention.
+It however, has extra features enabling specific data formats to be extracted such as a spectra. 
+The student will need to become familiar with this code, as small tweaks need to occur before it is added to SunPy. 
+
+Finally, the plugin will be created using Python.
+Background in QT would ideally be needed but not necessary.
+Since Ginga has a QT backend we will exploit. 
+
+Plugin Features:
+1. Open FITS file and call the correct SunPy Map or Cube class. Ideally full IRIS support
+2. WCS integration?
+3. Perform slit analysis, being able to choose: time and wavelength range 
+4. TBA
+
+**Requirements**: Python and basic knowledge of GUI design. 
+
+**Expected Outcomes**: 4D Cube class, GUI Ginga plugin
+
+**Mentors**: Steven Christe (NASA GSFC, SunPy), Stuart Mumford (Sheffield University)
 
 ## IRIS Integration
 **Description**:
