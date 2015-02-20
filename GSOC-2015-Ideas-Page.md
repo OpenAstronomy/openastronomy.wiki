@@ -1,7 +1,7 @@
 # SunPy
 
-## IRIS, 4D Cubes and GUI
-**Description**:
+### IRIS, 4D Cubes and GUI
+####Description:
 
 Recently, a new Sun observing satellite was launched, called [IRIS](http://iris.lmsal.com).
 It performs high-resolution, multi-wavelength observations of the solar atmosphere.
