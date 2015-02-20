@@ -33,11 +33,13 @@ Plugin Features:
 3. Perform slit analysis, being able to choose: time and wavelength range 
 4. TBA
 
-**Requirements**: Python and basic knowledge of GUI design. 
+*Requirements:* Python and basic knowledge of GUI design. 
 
-**Expected Outcomes**: 4D Cube class, GUI Ginga plugin
+*Astronomy knowledge needed:* None
 
-**Mentors**: Steven Christe (NASA GSFC, SunPy), Stuart Mumford (Sheffield University)
+*Expected Outcomes:* 4D Cube class, GUI Ginga plugin
+
+*Mentors:* Steven Christe (NASA GSFC, SunPy), Stuart Mumford (Sheffield University)
 
 ## IRIS Integration
 **Description**:
