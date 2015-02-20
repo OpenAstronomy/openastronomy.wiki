@@ -8,7 +8,7 @@
 
 *Expected Outcomes:* 4D Cube class, GUI Ginga plugin
 
-*Mentors:* Steven Christe (NASA GSFC, SunPy), Stuart Mumford (Sheffield University)
+*Mentors:* Steven Christe (NASA GSFC, SunPy), Stuart Mumford (Sheffield University), Freddie Mather (Sheffield University), Samuel Bennett (Sheffield University).
 
 #### Description:
 
