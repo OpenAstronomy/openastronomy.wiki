@@ -15,5 +15,5 @@ Below is a list of the projects that are part of it, and which one has been cont
 | [spacepy](http://spacepy.lanl.gov/) | python | :grey_question: | S Morley | Nov 2015|
 | [haskell in astronomy]( https://github.com/DougBurke/astro-haskell)| haskell | :grey_question: |[@DougBurke](https://github.com/DougBurke)| Oct 2015 |
 | [sherpa](https://github.com/sherpa/sherpa) | python | :grey_question: | [@olaurino](https://github.com/olaurino) | :grey_question: (by DougBurke)|
-
+| [debian](https://www.debian.org/) | deb | :grey_question: | [@Olebole](https://github.com/olebole)| Aug 2015 (by himself)|
 All of them has been contacted by @dpshelio unless otherwise specified.
