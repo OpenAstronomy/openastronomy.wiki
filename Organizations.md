@@ -6,7 +6,7 @@ Below is a list of the projects that are part of it, and which one has been cont
 | [astropy](http://www.astropy.org/) | python | :white_check_mark: | [@eteq](https://github.com/eteq) | 2014|
 | [sunpy](http://sunpy.org) | python | :white_check_mark: | [@dpshelio]( https://github.com/dpshelio)| 2014 |
 | [chiantipy](http://chiantipy.sourceforge.net/) | python | :white_check_mark: | [@kdere](https://github.com/kdere)| 2014 |
-| [yt](http://yt-project.org/) | python | :white_check_mark: | M Turk | 2014|
+| [yt](http://yt-project.org/) | python | :white_check_mark: | [@matthewturk](https://sites.google.com/site/matthewturk/) | 2014|
 | [julia-astro](http://juliaastro.github.io/) | julia | :white_check_mark: | [@kbarbary](https://github.com/kbarbary) | Oct 2015 |
 | [astro.js](http://www.astrojs.org/) | js | :grey_question: | [@slowe](https://github.com/slowe) | Oct 2015 |
 | [topcat](http://www.star.bris.ac.uk/~mbt/topcat/) | java | :grey_question: | [@mbtaylor](https://github.com/kbarbary)| Oct 2015 |
