@@ -9,8 +9,8 @@ Below is a list of the projects that are part of it, and which one has been cont
 | [yt](http://yt-project.org/) | python | :white_check_mark: | [@matthewturk](https://sites.google.com/site/matthewturk/) | 2014|
 | [julia-astro](http://juliaastro.github.io/) | julia | :white_check_mark: | [@kbarbary](https://github.com/kbarbary) | Oct 2015 |
 | [astro.js](http://www.astrojs.org/) | js | :grey_question: | [@slowe](https://github.com/slowe) | Oct 2015 |
-| [topcat](http://www.star.bris.ac.uk/~mbt/topcat/) | java | :grey_question: | [@mbtaylor](https://github.com/kbarbary)| Oct 2015 |
-| [starlink](http://github.com/starlink) | Fortran, perl, java | :grey_question: | [@timj](https://github.com/timj) | Oct 2015 :grey_question: (by mbtaylor)|
+| [topcat](http://www.star.bris.ac.uk/~mbt/topcat/) | java | :negative_squared_cross_mark:  | [@mbtaylor](https://github.com/kbarbary)| Oct-Dec 2015 |
+| [starlink](http://github.com/starlink) | Fortran, perl, java | :grey_question: | [@timj](https://github.com/timj) | Dec 2015 |
 | [aladin](http://aladin.u-strasbg.fr/) and [CDS](http://cds.u-strasbg.fr/)| java | :negative_squared_cross_mark: | Pierre Fernique and [cds](mailto:cds-question@unistra.fr) | Oct 2015 |
 | [spacepy](http://spacepy.lanl.gov/) | python | :grey_question: | [@drsteve](https://github.com/drsteve) | Nov 2015|
 | [haskell in astronomy]( https://github.com/DougBurke/astro-haskell)| haskell | :grey_question: |[@DougBurke](https://github.com/DougBurke)| Oct 2015 |
