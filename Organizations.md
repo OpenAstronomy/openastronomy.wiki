@@ -16,4 +16,6 @@ Below is a list of the projects that are part of it, and which one has been cont
 | [haskell in astronomy]( https://github.com/DougBurke/astro-haskell)| haskell | :grey_question: |[@DougBurke](https://github.com/DougBurke)| Oct 2015 |
 | [sherpa](https://github.com/sherpa/sherpa) | python | :grey_question: | [@olaurino](https://github.com/olaurino) | :grey_question: (by DougBurke)|
 | [debian](https://www.debian.org/) | deb | :grey_question: | [@Olebole](https://github.com/olebole)| Aug 2015 (by himself)|
+| [casacore](https://github.com/casacore) | python, c++ | :grey_question: | [@gijzelaerr](https://github.com/gijzelaerr) | Feb 2016 | 
+
 All of them has been contacted by @dpshelio unless otherwise specified.
