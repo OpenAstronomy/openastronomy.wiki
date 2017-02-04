@@ -19,6 +19,7 @@ Below is a list of the projects that are part of it, and which one has been cont
 | [casacore](https://github.com/casacore) | python, c++ | :grey_question: | [@gijzelaerr](https://github.com/gijzelaerr) | Feb 2016 | 
 | [Italian Mars Society](http://www.marssociety.it/) | various | ❔  | Antonio del Mastro | Mar 2016 | 
 | [(j)helioviewer](https://github.com/helioviewer-project) | java, python | ❔ | [@wafels](https://github.com/wafels), Bogdan Nicula | Apr 2016 |
+| [AstrolibR](https://cran.r-project.org/web/packages/astrolibR/index.html)| R | ❔  |  	Eric D. Feigelson |  Feb 2017 |
 
 
 All of them has been contacted by @dpshelio unless otherwise specified.
