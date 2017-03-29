@@ -42,7 +42,7 @@ The following are the Pull requests, Issues (both open and closed) I contributed
 Contribution to other repositories:
 
 * ``pyjs9`` core modules had issues with installation because of incorrect tab sequences used while development. ([#8](https://github.com/ericmandel/pyjs9/pull/8)). The ``__init__.py`` had variable indentation because of some problems with emacs and that was causing the installation to fail. I found the [issue](https://github.com/ericmandel/pyjs9/issues/7) and then fixed it in the above mentioned PR. **Merged**
-* I am the developer of the [API](http://narwhal.astro.yale.edu:8080/) and [Web Interface](http://narwhal.astro.yale.edu/) which is providing data access services to the astronomical community. It is still in its development and testing phase but the entire codebase and repositories will be publically available upon completion. The raw data is already made public after the initial Hubble servey. 
+* I am the core developer of the [API](http://narwhal.astro.yale.edu:8080/) and [Web Interface](http://narwhal.astro.yale.edu/) which is providing data access services to the astronomical community for the [3D-HST Project](http://3dhst.research.yale.edu/  ) of Hubble. It is still in its development and testing phase but the entire codebase and repositories will be publically available upon completion. The raw data is already made public after the initial Hubble servey. 
 
 I use a Apple MacOSX environment for development and have been using it for the past 4 years. I am also familiar with Git, astroquery, astropy, anaconda and astroconda workflow.
 
@@ -123,7 +123,7 @@ During the second evaluation the build environment tests and integration will be
 This period will be used to work and implement the [#845](https://github.com/astropy/astroquery/issues/845) issue. This is a new feature requests made by many users of the astroquery modules. This feature enhances the functionality, usability and scientific impact of the entire module and is hence an important aspect to be added. This will be requiring to add the common module in all the searches used which have conesearch functionality. This will need it’s own tests and editing of the documentations of the data processing units. 
 
 ### 21st August - 29th August (1 week)
-This week will be used to take in the entire project and change any loopholes discovered up till this point and make some final revisions to the project in general for a smooth transition to a new release.  
+This week will be used to take in the entire project and change any holes discovered up till this point and make some final revisions to the project in general for a smooth transition to a new release.  
 
 
 ### 29th August - 5th September (1 week)
