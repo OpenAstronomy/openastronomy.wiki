@@ -137,7 +137,7 @@ Final results of Google Summer of Code 2016 announced.
 Since I am a final year student and my semester end on 5th June, I’ll be totally free from any commitments after that. I have my job starting from September and hence gives me exactly three free months to work on this project. This will help me to give 40 hours per week easily and even more, if needed, as I will be free from any commitment during this period. I don't have any logistical issues as well, I am well connected to 24*7 access to high-speed internet
 
 * I have **not** participated in GSoC before.
-* I am **not** applying to any other organization except ``OpenAstronomy`` for ``astroquery``.
+* I am **not** applying to any other organization except ``OpenAstronomy`` for ``astropy/astroquery``.
 
 ## 12. About Me.
 
