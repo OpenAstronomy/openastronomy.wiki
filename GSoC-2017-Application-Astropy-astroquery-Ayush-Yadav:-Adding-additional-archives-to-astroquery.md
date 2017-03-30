@@ -116,7 +116,8 @@ The first review period will require the test modules to be setup. After the tes
 
 ### 1st July - 24th July (~3 weeks)
 The results of the first test of the NOAO will help us clear out some basic bugs found and make necessary changes to the core modules. This period will also require a comprehensive guidelines and documentation to be completed for release. At this end of this week, code refactoring after reviews from mentors and contributors will be received and final changes will be completed at the end of this period.
-### 24th July - 28th June (4 days, Second evaluation)
+
+### 24th July - 28th July (4 days, Second evaluation)
 During the second evaluation the build environment tests and integration will be tested and after minor changes (if any) the codebase will be altered to fit the environment. The module will be released at the end of this evaluation, on success.
 
 ### 28th July - 21th August (4 weeks)
