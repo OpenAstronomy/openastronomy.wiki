@@ -30,16 +30,22 @@ I will be graduating in June 2017 from In.
 * Graduation date: June 2017
 * Degree: Bachelor of Engineering
 
-### 4. Pull Requests
-The following are the Pull requests, Issues (both open and closed) I contributed to in ``astroquery``:
+### 4. Pull Requests, Issues and Other contributions
+
+#### The following are the Pull requests (both open and closed) I contributed to in ``astroquery``:
 
 * The issue was to refactor the angle parsing and use astropy to do this rather than astroquery itself. ([#867](https://github.com/astropy/astroquery/pull/867)). This PR dealt with refactoring and fixing the use astropy angle parsing directly rather than use astroquery for that purpose. Test modules and utils were changed in the process. **Merged**
 * Fixed the Notes Issue in docstring of ``IrsaClass`` ([#851](https://github.com/astropy/astroquery/pull/851)). The ``IRSAClass`` had a reference to the notes which did not existed. **Merged**
 * Parallel query example fixed for the API documentation ([#856](https://github.com/astropy/astroquery/pull/856)). This PR dealt with fixing the API documentation which incorrectly showed the example for parallel queries. The issue was fixed and pycodestyle was used to implement a correct coding standard. **Merged**
 * Fixing the documentation issue for Magpis with incorrect naming of variable. ([#868](https://github.com/astropy/astroquery/pull/868)). I raised a issue ([#865](https://github.com/astropy/astroquery/issues/865)) with ``Magpis`` documentaion while going through the code and fixed it in this PR. **Open**
+
+#### Issues created in astroquery
+
 * This issue was created to add a new service to the astroquery module. ([#853](https://github.com/astropy/astroquery/issues/853)). A new service issue was created for the core dev team of astroquery to inform about the new possible service that can be included in the fold of astroquery. The module being discussed is [3D-HST Project](http://narwhal.astro.yale.edu:8080/). **Open**
 
-Contribution to other repositories:
+#### Other contributions:
+
+My contributions to other repositories in the area of astronomical software development:
 
 * ``pyjs9`` core modules had issues with installation because of incorrect tab sequences used while development. ([#8](https://github.com/ericmandel/pyjs9/pull/8)). The ``__init__.py`` had variable indentation because of some problems with emacs and that was causing the installation to fail. I found the [issue](https://github.com/ericmandel/pyjs9/issues/7) and then fixed it in the above mentioned PR. **Merged**
 * I am the core developer of the [API](http://narwhal.astro.yale.edu:8080/) and [Web Interface](http://narwhal.astro.yale.edu/) which is providing data access services to the astronomical community for the [3D-HST Project](http://3dhst.research.yale.edu/  ) of Hubble. It is still in its development and testing phase but the entire codebase and repositories will be publically available upon completion. The raw data is already made public after the initial Hubble servey. 
@@ -86,8 +92,7 @@ After the development phase, write a test module to check for the correctness an
 
 After this, we need to refine its documentation to cater for new user base that is going to use it. This will conclude one cycle of development. This cycle can be repeated to add another module from the issue list mentioned above. 
 
-Another aspect that came into light while working on the repo, project mentor [Adam](https://github.com/keflavich), pointed out that the current service also needs some additions of features. One such feature is adding distance column ([#845](https://github.com/astropy/astroquery/issues/845)) to the returned fields in different searches in the module. This is one sub-task that can be completed with minimal effort as I already have worked in distance calculation during object and cone search. 
-
+Another aspect that came into light while working on the repo, project mentors [Brigitta](https://github.com/bsipocz) and [Adam](https://github.com/keflavich),  pointed out that the current services also need work on the bugs in testing modules that have been in the codebase for quite long. One such bug is configuring and setting up remote testing units ([#595](https://github.com/astropy/astroquery/issues/595)) for some of the major API’s in the modules. Many of the services are not using assert cases correctly leading to false positives and in some cases the coverage is decreasing. This is an important issue that needs to be worked out soon. 
 
 
 ### 8. Deliverables
@@ -118,10 +123,20 @@ The first review period will require the test modules to be setup. After the tes
 The results of the first test of the NOAO will help us clear out some basic bugs found and make necessary changes to the core modules. This period will also require a comprehensive guidelines and documentation to be completed for release. At this end of this week, code refactoring after reviews from mentors and contributors will be received and final changes will be completed at the end of this period.
 
 ### 24th July - 28th July (4 days, Second evaluation)
-During the second evaluation the build environment tests and integration will be tested and after minor changes (if any) the codebase will be altered to fit the environment. The module will be released at the end of this evaluation, on success.
+During the second evaluation the build environment tests and integration will be tested and after minor changes (if any) the codebase will be altered to fit the environment. The module will be merged at the end of this evaluation, on success.
 
 ### 28th July - 21th August (4 weeks)
-This period will be used to work and implement the [#845](https://github.com/astropy/astroquery/issues/845) issue. This is a new feature requests made by many users of the astroquery modules. This feature enhances the functionality, usability and scientific impact of the entire module and is hence an important aspect to be added. This will be requiring to add the common module in all the searches used which have conesearch functionality. This will need it’s own tests and editing of the documentations of the data processing units. 
+This period will be used to work on and implement the [#595](https://github.com/astropy/astroquery/issues/595) issue. This is one of the key issues that needs to be taken care of because of its utility to a stable build in the later stages. The problem arises because the test modules are not clearly coded to make sure that the assert statements for unit tests are actually working. This will need to be worked out step-by-step with one API at a time in the module. The details and timeline for this will be as follows: 
+
+-> Start with the list in the issue page and select one from the top in order of their use. 
+
+-> For the first week work on two API’s and fix the test mechanism for these modules. **(1 week)**
+
+-> Upon successful tests and integration, it can be reviewed and merged in the branch. 
+
+-> This process will continue for four weeks and hopefully by the end of this coding sprint I will be able to complete the most important modules with working test services as expected. **(3 weeks) completing 8 most used modules of astroquery.**
+ 
+This is one of the issues that has been here in astroquery for a long time and will need to be solved soon for future stable releases. 
 
 ### 21st August - 29th August (1 week)
 This week will be used to take in the entire project and change any holes discovered up till this point and make some final revisions to the project in general for a smooth transition to a new release.  
