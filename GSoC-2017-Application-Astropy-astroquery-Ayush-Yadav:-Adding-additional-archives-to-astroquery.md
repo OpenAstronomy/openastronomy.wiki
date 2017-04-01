@@ -37,7 +37,7 @@ I will be graduating in June 2017 from In.
 * The issue was to refactor the angle parsing and use astropy to do this rather than astroquery itself. ([#867](https://github.com/astropy/astroquery/pull/867)). This PR dealt with refactoring and fixing the use astropy angle parsing directly rather than use astroquery for that purpose. Test modules and utils were changed in the process. **Merged**
 * Fixed the Notes Issue in docstring of ``IrsaClass`` ([#851](https://github.com/astropy/astroquery/pull/851)). The ``IRSAClass`` had a reference to the notes which did not existed. **Merged**
 * Parallel query example fixed for the API documentation ([#856](https://github.com/astropy/astroquery/pull/856)). This PR dealt with fixing the API documentation which incorrectly showed the example for parallel queries. The issue was fixed and pycodestyle was used to implement a correct coding standard. **Merged**
-* Fixing the documentation issue for Magpis with incorrect naming of variable. ([#868](https://github.com/astropy/astroquery/pull/868)). I raised a issue ([#865](https://github.com/astropy/astroquery/issues/865)) with ``Magpis`` documentaion while going through the code and fixed it in this PR. **Open**
+* Fixing the documentation issue for Magpis with incorrect naming of variable. ([#880](https://github.com/astropy/astroquery/pull/880)). I raised a issue ([#865](https://github.com/astropy/astroquery/issues/865)) with ``Magpis`` documentaion while going through the code and fixed it in this PR. **Open**
 
 #### Issues created in astroquery
 
