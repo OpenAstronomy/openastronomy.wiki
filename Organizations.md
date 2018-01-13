@@ -21,5 +21,7 @@ Below is a list of the projects that are part of it, and which one has been cont
 | [(j)helioviewer](https://github.com/helioviewer-project) | java, python | ❔ | [@wafels](https://github.com/wafels), Bogdan Nicula | Apr 2016 ||
 | [AstrolibR](https://cran.r-project.org/web/packages/astrolibR/index.html)| R | ❔  |  	Eric D. Feigelson |  Feb 2017 ||
 | [HelioPy](http://heliopy.org/) | python |  :white_check_mark: | [@dstansby](https://github.com/dstansby) | Jan 2018 |:white_check_mark:|
+| [Stingray](http://stingraysoftware.github.io/) | python | ❔ | [@abigailStev](https://github.com/abigailStev)[1] | Jan 2018 | 2016 - [Timelab](http://timelabtechnologies.com/index.html),<br> 2017 - [PSF](https://wiki.python.org/moin/SummerOfCode)|
 
 All of them has been contacted by @dpshelio unless otherwise specified.
+[1] They contacted @cadair
