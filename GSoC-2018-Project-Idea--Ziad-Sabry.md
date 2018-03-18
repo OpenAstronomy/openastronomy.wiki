@@ -30,7 +30,7 @@ tags:
  - GUI (tkInter)
 
 collaborating projects:
- - Could interest Astropy or Glue
+ - Could interest Glue
 
 ---
 This GUI is intended for extra-galactical astronomers interested in a user friendly tool that allows for flexible viewing, model fitting, and mining of galaxy cluster data. Using a myriad of widgets and functions, the astronomer will be able to make sense of a particular galaxy cluster's dynamics by using interactive plots, numerous widgets, a fitting tool, as well as a cosmology calculator.
