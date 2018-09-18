@@ -7,7 +7,7 @@ Below is a list of the projects that are part of it, and which one has been cont
 | [sunpy](http://sunpy.org) | python | :white_check_mark: | [@dpshelio]( https://github.com/dpshelio)| 2014 | :white_check_mark:|
 | [chiantipy](http://chiantipy.sourceforge.net/) | python | :white_check_mark: | [@kdere](https://github.com/kdere)| 2014 ||
 | [yt](http://yt-project.org/) | python | :white_check_mark: | [@matthewturk](https://sites.google.com/site/matthewturk/) | 2014| 2018 with NumFOCUS|
-| [julia-astro](http://juliaastro.github.io/) | julia | :white_check_mark: | [@kbarbary](https://github.com/kbarbary) | Oct 2015 |:white_check_mark:|
+| [julia-astro](http://juliaastro.github.io/) | julia | :white_check_mark: | [@giordano](https://github.com/giordano)         | Oct 2015 |:white_check_mark:|
 | [casacore](https://github.com/casacore) | python, c++ | :white_check_mark:  | [@gijzelaerr](https://github.com/gijzelaerr) | Feb 2016 | :white_check_mark:|
 | [Italian Mars Society](http://www.marssociety.it/) | various | ❔  | Antonio del Mastro | Mar 2016 | |
 | [Glue](http://www.glueviz.org/)  | python |  :white_check_mark: | [@astrofrog](https://github.com/astrofrog) | Jan 2017 |:white_check_mark:|
