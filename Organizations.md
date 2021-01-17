@@ -11,7 +11,7 @@ Below is a list of the projects that are part of it, and which one has been cont
 | [casacore](https://github.com/casacore) | python, c++ | :white_check_mark:  | [@gijzelaerr](https://github.com/gijzelaerr) | Feb 2016 | :white_check_mark:|
 | [Italian Mars Society](http://www.marssociety.it/) | various | ❔  | Antonio del Mastro | Mar 2016 | |
 | [Glue](http://www.glueviz.org/)  | python |  :white_check_mark: | [@astrofrog](https://github.com/astrofrog) | Jan 2017 |:white_check_mark:|
-| [poliastro](https://poliastro.readthedocs.io/)  | python      | :white_check_mark: | [@Juanlu001](https://github.com/Juanlu001) | Feb 2018 | :white_check_mark:|
+| [poliastro](https://docs.poliastro.space/)  | python      | :white_check_mark: | [@astrojuanlu](https://github.com/astrojuanlu) | Feb 2018 | :white_check_mark:|
 | [PlasmaPy](http://www.plasmapy.org/) | python      | :white check mark: | [@SolarDrew](https://github.com/SolarDrew) | Feb 2018 | :white_check_mark:|
 | [HelioPy](http://heliopy.org/) | python |  :white_check_mark: | [@dstansby](https://github.com/dstansby) | Jan 2018 |:white_check_mark:|
 | [sherpa](https://github.com/sherpa/sherpa) | python | :white_check_mark: | [@olaurino](https://github.com/olaurino) |                               | :white_check_mark:|
