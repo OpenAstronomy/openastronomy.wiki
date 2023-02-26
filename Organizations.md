@@ -28,3 +28,6 @@ Below is a list of the projects that are part of it, and which one has been cont
 
 All of them has been contacted by @dpshelio unless otherwise specified.
 [1] They contacted @cadair
+
+
+Besides organizations, we can also list supportive institutions. Institutions that in some way are supporting one or more of our sub-organizations. 
